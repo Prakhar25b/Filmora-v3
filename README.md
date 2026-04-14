@@ -4,8 +4,9 @@ A movie discovery and tracking app built with **React + Vite**. Search any film,
 
 > **Upgrade from v2:** Same features, completely optimised internals. This version fixes stale closure bugs, eliminates unnecessary re-renders using `useCallback`, parallelises TMDB API calls with `Promise.all`, and tightens up every file. The app is faster, more correct, and production-grade.
 
----
+[🔗 Live Demo](https://prakhar25b.github.io/Filmora-v3/) , [🔗 Vercel]()
 
+---
 ## ✨ Features
 
 - 🔍 **Live search** — results appear as you type (500ms debounce)
